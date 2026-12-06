@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mission Fit India — Body Fuel Station</title>
+    <meta
+      name="description"
+      content="Personalized fitness and nutrition guidance built on the 80% Nutrition + 20% Exercise = 100% Fitness philosophy, with English, Hindi, and Marathi support."
+    />
+    <meta property="og:title" content="Mission Fit India — Body Fuel Station" />
+    <meta
+      property="og:description"
+      content="Personalized fitness and nutrition guidance built on the 80% Nutrition + 20% Exercise = 100% Fitness philosophy, with English, Hindi, and Marathi support."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Wix Madefor Display, Instrument Sans, Source Code Pro & Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&family=Wix+Madefor+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Pure CSS3 Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body id="top">
+    <!-- ====================================================================
+         A. STICKY NAVIGATION BAR
+         ==================================================================== -->
+    <header class="site-header" id="site-header">
+      <div class="container navbar">
+        <!-- Brand Logo & Name -->
+        <a href="#home" class="brand" aria-label="Mission Fit India Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-i18n="brand_name">Mission Fit India</span>
+            <span class="brand-assoc" data-i18n="brand_assoc">Body Fuel Station</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link is-active" data-section="home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#services" class="nav-link" data-section="services" data-i18n="nav_services">Our Services</a></li>
+            <li><a href="#nutrition" class="nav-link" data-section="nutrition" data-i18n="nav_nutrition">Nutrition &amp; Fitness</a></li>
+            <li><a href="#benefits" class="nav-link" data-section="benefits" data-i18n="nav_benefits">Health Benefits</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav_contact">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <!-- Language Switcher, Consultation CTA & Mobile Menu Toggle -->
+        <div class="nav-actions">
+          <div class="lang-switcher" role="group" aria-label="Language Switcher">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">हिन्दी</button>
+            <button type="button" class="lang-btn" data-lang-btn="mr" aria-pressed="false">मराठी</button>
+          </div>
+
+          <a href="#contact" class="btn btn--accent nav-cta" data-i18n="nav_cta">Book Consultation</a>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link is-active" data-section="home" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about" data-i18n="nav_about">About Us</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-section="services" data-i18n="nav_services">Our Services</a></li>
+          <li><a href="#nutrition" class="mobile-nav-link" data-section="nutrition" data-i18n="nav_nutrition">Nutrition &amp; Fitness</a></li>
+          <li><a href="#benefits" class="mobile-nav-link" data-section="benefits" data-i18n="nav_benefits">Health Benefits</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact" data-i18n="nav_contact">Contact Us</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--accent btn--full mobile-cta-link" data-i18n="nav_cta">Book Consultation</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================================================================
+           B. HERO SECTION
+           ================================================================== -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <!-- Left: Brand Message & Primary Actions -->
+          <div class="hero-content">
+            <p class="hero-tagline">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span data-i18n="hero_tagline">Be Fit &amp; Help Others To Be Fit</span>
+            </p>
+
+            <h1 class="hero-heading" data-i18n="hero_heading">
+              Transform Your Health. Transform Your Life.
+            </h1>
+
+            <p class="hero-subtext" data-i18n="hero_subtext">
+              Your journey towards a healthier, stronger and happier life starts here. Get personalized fitness and nutrition guidance with Mission Fit India.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn--primary">
+                <span data-i18n="hero_cta_primary">Start Your Fitness Journey</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a href="#services" class="btn btn--outline" data-i18n="hero_cta_secondary">
+                Explore Our Services
+              </a>
+            </div>
+
+            <p class="hero-quote">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7Z" />
+                <path d="M9 21h6" />
+              </svg>
+              <span data-i18n="hero_quote">"We Provide You Food Which Changes Your Life."</span>
+            </p>
+          </div>
+
+          <!-- Right: Hero Lifestyle Photography + 80/20/100 Philosophy Bar -->
+          <div class="hero-media-card">
+            <img
+              src="public/images/hero-wellness.jpg"
+              alt="Smiling healthy couple preparing fresh green nutrition and smoothies in a sunlit kitchen"
+              class="hero-photo"
+              referrerpolicy="no-referrer"
+            />
+            <div class="hero-stats" aria-label="80 percent nutrition plus 20 percent exercise equals 100 percent fitness">
+              <div class="hero-stat">
+                <span class="hero-stat-value hero-stat-value--primary tabular-nums">80%</span>
+                <span class="hero-stat-label" data-i18n="hero_stat_nutrition">Nutrition</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-value hero-stat-value--secondary tabular-nums">20%</span>
+                <span class="hero-stat-label" data-i18n="hero_stat_exercise">Exercise</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-value hero-stat-value--dark tabular-nums">100%</span>
+                <span class="hero-stat-label" data-i18n="hero_stat_fitness">Fitness</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           C. ABOUT US SECTION
+           ================================================================== -->
+      <section class="section section--white" id="about">
+        <div class="container">
+          <!-- Two-Column Brand Introduction -->
+          <div class="about-intro-grid reveal">
+            <div class="about-copy">
+              <span class="eyebrow" data-i18n="about_eyebrow">About Mission Fit India &amp; Body Fuel Station</span>
+              <h2 class="section-title" data-i18n="about_heading">
+                Building Healthier Lives Through Everyday Nutrition &amp; Discipline
+              </h2>
+              <p class="section-subtitle" data-i18n="about_intro">
+                Mission Fit India is a fitness and wellness consultancy associated with Body Fuel Station. Together, we guide individuals and families toward practical, sustainable daily health habits without extreme crash diets.
+              </p>
+              <p class="about-quote" data-i18n="about_quote">
+                "Be Fit &amp; Help Others To Be Fit — We Provide You Food Which Changes Your Life."
+              </p>
+            </div>
+
+            <div class="photo-frame about-photo">
+              <img
+                src="public/images/wellness-consultation.jpg"
+                alt="Wellness consultant discussing a personalized balanced meal guide with a client"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+
+          <!-- Body Fuel Station, Our Mission & Our Vision -->
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <div class="icon-box icon-box--primary" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+              </div>
+              <h3 data-i18n="about_bfs_title">About Body Fuel Station</h3>
+              <p data-i18n="about_bfs_desc">
+                Body Fuel Station is our nutrition-focused partner. Grounded in the belief that everyday food is the foundation of vitality, it brings simple meal awareness and supportive daily nutrition habits to individuals and families.
+              </p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="icon-box icon-box--secondary" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <circle cx="12" cy="12" r="6" />
+                  <circle cx="12" cy="12" r="2" />
+                </svg>
+              </div>
+              <h3 data-i18n="about_mission_title">Our Mission</h3>
+              <p data-i18n="about_mission_desc">
+                Our mission is to replace confusion with clear, personal guidance on food and daily movement so you can stay fit, feel energetic, and inspire the people around you to live healthier.
+              </p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="icon-box icon-box--accent" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </div>
+              <h3 data-i18n="about_vision_title">Our Vision</h3>
+              <p data-i18n="about_vision_desc">
+                Our vision is a healthier community where every household understands the 80% Nutrition + 20% Exercise = 100% Fitness balance and builds lifelong wellness habits.
+              </p>
+            </article>
+          </div>
+
+          <!-- Importance of Nutrition & Exercise -->
+          <div class="about-balance-grid reveal">
+            <div class="photo-frame about-photo">
+              <img
+                src="public/images/active-lifestyle.jpg"
+                alt="Adults enjoying morning stretching and brisk walking in a sunlit green park"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+
+            <div class="about-balance-copy">
+              <h3 data-i18n="about_balance_title">Why Nutrition &amp; Exercise Work Together</h3>
+              <p data-i18n="about_balance_p1">
+                Importance of Nutrition: Every cell, muscle fiber, and daily energy cycle depends on what you eat. Exercise strengthens your body, but it cannot compensate for unbalanced everyday meals. That is why 80% of lasting fitness comes from smart nutrition.
+              </p>
+              <p data-i18n="about_balance_p2">
+                Importance of Exercise: Regular movement tailored to your age and comfort keeps your heart active, protects joints, builds stamina, and lifts your mood. Pairing 20% consistent activity with 80% balanced nutrition unlocks 100% fitness.
+              </p>
+              <a href="#nutrition" class="text-link">
+                <span data-i18n="about_balance_link">Explore Our 80/20 Philosophy</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Wellness Consultants -->
+          <div class="consultants-block reveal">
+            <div class="consultants-header">
+              <h3 data-i18n="about_team_title">Connect With Our Wellness Consultants</h3>
+              <p data-i18n="about_team_sub">
+                Speak directly with our team for practical, one-on-one nutrition and healthy lifestyle guidance.
+              </p>
+            </div>
+
+            <div class="consultants-grid">
+              <article class="consultant-card">
+                <div class="consultant-top">
+                  <div class="consultant-avatar" aria-hidden="true">DN</div>
+                  <div>
+                    <h4 class="consultant-name">Dhiraj Neware</h4>
+                    <p class="consultant-role" data-i18n="consultant_role">Fitness &amp; Nutrition Consultant</p>
+                  </div>
+                </div>
+                <p data-i18n="consultant_dhiraj_bio">
+                  Available for personalized nutrition guidance, weight management support, and daily lifestyle planning.
+                </p>
+                <div class="consultant-actions">
+                  <a href="tel:+918805125515" class="phone-link tabular-nums">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <span>8805125515</span>
+                  </a>
+                  <a href="#contact" class="text-link" data-i18n="consultant_book">Book Consultation</a>
+                </div>
+              </article>
+
+              <article class="consultant-card">
+                <div class="consultant-top">
+                  <div class="consultant-avatar" aria-hidden="true">HN</div>
+                  <div>
+                    <h4 class="consultant-name">Himanshu Neware</h4>
+                    <p class="consultant-role" data-i18n="consultant_role">Fitness &amp; Nutrition Consultant</p>
+                  </div>
+                </div>
+                <p data-i18n="consultant_himanshu_bio">
+                  Available for one-on-one wellness consultations, fitness awareness, and sustainable routine guidance.
+                </p>
+                <div class="consultant-actions">
+                  <a href="tel:+919325260063" class="phone-link tabular-nums">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <span>9325260063</span>
+                  </a>
+                  <a href="#contact" class="text-link" data-i18n="consultant_book">Book Consultation</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           D. OUR SERVICES SECTION (12 Wellness & Nutrition Programs)
+           ================================================================== -->
+      <section class="section section--light" id="services">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <span class="eyebrow" data-i18n="services_eyebrow">Our Services</span>
+            <h2 class="section-title" data-i18n="services_heading">
+              Personalized Fitness &amp; Nutrition Guidance
+            </h2>
+            <p class="section-subtitle" data-i18n="services_subtext">
+              Practical guidance focused on everyday food choices and active habits across every stage of life.
+            </p>
+          </div>
+
+          <div class="services-grid reveal">
+            <!-- Service 1: Weight Loss Guidance -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 17 13.5 8.5 8.5 13.5 2 7" />
+                    <polyline points="16 17 22 17 22 11" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_1_title">Weight Loss Guidance</h3>
+                <p data-i18n="srv_1_desc">
+                  Balanced meal habits and realistic activity routines to help you manage weight sustainably without starving.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_1_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 2: Weight Gain Guidance -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                    <polyline points="16 7 22 7 22 13" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_2_title">Weight Gain Guidance</h3>
+                <p data-i18n="srv_2_desc">
+                  Nutrient-dense food planning and healthy eating schedules to support steady, wholesome weight gain.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_2_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 3: Muscle Gain Guidance -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6.5 6.5h11" />
+                    <path d="M6.5 17.5h11" />
+                    <path d="M6 12h12" />
+                    <rect x="2" y="8" width="4" height="8" rx="1" />
+                    <rect x="18" y="8" width="4" height="8" rx="1" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_3_title">Muscle Gain Guidance</h3>
+                <p data-i18n="srv_3_desc">
+                  Protein-focused nutrition guidance and strength-supportive daily habits for lean muscle development.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_3_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 4: Nutrition Guidance -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-3.2 1.5-5 1.5S9.22 5 7 5a4.91 4.91 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z" />
+                    <path d="M10 2c1 .5 2 2 2 5" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_4_title">Nutrition Guidance</h3>
+                <p data-i18n="srv_4_desc">
+                  Everyday balanced food education built around the 80% Nutrition + 20% Exercise philosophy.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_4_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 5: Healthy Skin & Glowing Skin -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_5_title">Healthy Skin &amp; Glowing Skin</h3>
+                <p data-i18n="srv_5_desc">
+                  Hydration and antioxidant-rich food habits that nourish skin clarity and natural radiance from within.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_5_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 6: Child Growth & Development -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M6 21v-2a6 6 0 0 1 12 0v2" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_6_title">Child Growth &amp; Development</h3>
+                <p data-i18n="srv_6_desc">
+                  Wholesome daily nutrition guidance to support active growth, focus, and healthy habits in growing children.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_6_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 7: Healthy Ageing -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_7_title">Healthy Ageing</h3>
+                <p data-i18n="srv_7_desc">
+                  Age-friendly nutrition and gentle daily movement habits to stay active, mobile, and independent.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_7_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 8: Digestive Health -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_8_title">Digestive Health</h3>
+                <p data-i18n="srv_8_desc">
+                  Fiber-rich whole foods, hydration, and mindful eating habits that support comfortable daily digestion.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_8_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 9: Energy & Vitality -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_9_title">Energy &amp; Vitality</h3>
+                <p data-i18n="srv_9_desc">
+                  Smart meal timing and balanced breakfasts designed to support steady alertness throughout the day.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_9_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 10: Stronger Bones & Joints -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="5" r="2" />
+                    <path d="m5 9 7 2 7-2" />
+                    <path d="M12 11v6" />
+                    <path d="m9 21 3-4 3 4" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_10_title">Stronger Bones &amp; Joints</h3>
+                <p data-i18n="srv_10_desc">
+                  Calcium-, protein-, and movement-focused guidance to support posture and everyday joint comfort.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_10_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 11: Better Immune Support -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_11_title">Better Immune Support</h3>
+                <p data-i18n="srv_11_desc">
+                  Vitamin-rich seasonal foods, adequate water, and restorative sleep habits to support daily resilience.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_11_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Service 12: General Wellness -->
+            <article class="service-card">
+              <div class="service-card-body">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                  </svg>
+                </div>
+                <h3 data-i18n="srv_12_title">General Wellness</h3>
+                <p data-i18n="srv_12_desc">
+                  Complete lifestyle guidance covering nutrition, hydration, sleep, and daily consistency for the whole family.
+                </p>
+              </div>
+              <button type="button" class="service-inquire-btn" data-select-service="srv_12_title">
+                <span data-i18n="service_action">Inquire Now</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           E. 80/20 FITNESS PHILOSOPHY SECTION
+           ================================================================== -->
+      <section class="section section--white" id="nutrition">
+        <div class="container">
+          <!-- Headline + Animated Circular 80/20 Donut Infographic -->
+          <div class="philosophy-hero reveal">
+            <div>
+              <span class="eyebrow" data-i18n="phil_eyebrow">Our Fitness Philosophy</span>
+              <h2 class="section-title" data-i18n="phil_heading">
+                80% Nutrition + 20% Exercise = 100% Fitness
+              </h2>
+              <p class="section-subtitle" data-i18n="phil_subtext">
+                Lasting wellness starts in your daily meals and is strengthened through consistent movement.
+              </p>
+            </div>
+
+            <div class="philosophy-donut-card">
+              <div class="donut-wrapper" id="fitness-donut" aria-label="80 percent nutrition and 20 percent exercise equal 100 percent fitness">
+                <svg viewBox="0 0 120 120" class="donut-svg" aria-hidden="true">
+                  <circle cx="60" cy="60" r="50" class="donut-track"></circle>
+                  <circle cx="60" cy="60" r="50" class="donut-segment-nutrition"></circle>
+                  <circle cx="60" cy="60" r="50" class="donut-segment-exercise"></circle>
+                </svg>
+                <div class="donut-center">
+                  <span class="donut-value tabular-nums">100%</span>
+                  <span class="donut-label" data-i18n="phil_ring_label">Complete Fitness</span>
+                </div>
+              </div>
+
+              <div class="donut-legend">
+                <div class="legend-item">
+                  <span class="legend-swatch legend-swatch--nutrition" aria-hidden="true"></span>
+                  <span data-i18n="phil_ring_80">80% Nutrition</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch legend-swatch--exercise" aria-hidden="true"></span>
+                  <span data-i18n="phil_ring_20">20% Exercise</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Formula Cards (80% + 20% = 100%) -->
+          <div class="formula-grid reveal">
+            <article class="formula-card">
+              <div>
+                <div class="formula-card-top">
+                  <div class="icon-box icon-box--primary" aria-hidden="true">
+                    <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-3.2 1.5-5 1.5S9.22 5 7 5a4.91 4.91 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z" />
+                      <path d="M10 2c1 .5 2 2 2 5" />
+                    </svg>
+                  </div>
+                  <span class="formula-percent formula-percent--primary tabular-nums">80%</span>
+                </div>
+                <h3 data-i18n="phil_card1_title">Nutrition Focus</h3>
+                <p data-i18n="phil_card1_desc">
+                  Balanced whole foods, essential proteins, vitamins, fiber, and clean hydration shape your energy and body composition.
+                </p>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill progress-fill--80"></div>
+              </div>
+            </article>
+
+            <article class="formula-card">
+              <div>
+                <div class="formula-card-top">
+                  <div class="icon-box icon-box--secondary" aria-hidden="true">
+                    <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="14" cy="4" r="2" />
+                      <path d="m10 22 2-6 4 2 2 4" />
+                      <path d="m7 10 4-2 3 3 4-1" />
+                      <path d="m12 16-4-2-2 4" />
+                    </svg>
+                  </div>
+                  <span class="formula-percent formula-percent--secondary tabular-nums">20%</span>
+                </div>
+                <h3 data-i18n="phil_card2_title">Regular Exercise</h3>
+                <p data-i18n="phil_card2_desc">
+                  30 to 45 minutes of daily walking, stretching, or strength activity keeps your metabolism active and joints strong.
+                </p>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill progress-fill--20"></div>
+              </div>
+            </article>
+
+            <article class="formula-card formula-card--featured">
+              <div>
+                <div class="formula-card-top">
+                  <div class="icon-box icon-box--accent" aria-hidden="true">
+                    <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="8" r="6" />
+                      <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                    </svg>
+                  </div>
+                  <span class="formula-percent formula-percent--primary tabular-nums">100%</span>
+                </div>
+                <h3 data-i18n="phil_card3_title">Complete Fitness</h3>
+                <p data-i18n="phil_card3_desc">
+                  When balanced nutrition meets regular movement, you build sustainable energy, confidence, and lifelong health habits.
+                </p>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill progress-fill--100"></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Comparison Cards: Balanced Nutrition vs Regular Exercise -->
+          <div class="comparison-grid reveal">
+            <article class="comparison-card">
+              <img
+                src="public/images/nutrition-bowl.jpg"
+                alt="Fresh balanced nutrition bowl with spinach, sprouts, chickpeas, cucumber, and seeds"
+                class="comparison-photo"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="comparison-head">
+                <h3 data-i18n="phil_nut_heading">Importance of Balanced Nutrition</h3>
+                <span class="comparison-share tabular-nums">80%</span>
+              </div>
+              <p data-i18n="phil_nut_desc">
+                Good nutrition fuels recovery, digestion, focus, and healthy weight management every single day.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span data-i18n="phil_nut_b1">Supports steady daily energy without afternoon fatigue</span>
+                </li>
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span data-i18n="phil_nut_b2">Nourishes digestion, natural skin glow, and daily immunity</span>
+                </li>
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span data-i18n="phil_nut_b3">Creates practical eating habits for the entire household</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="comparison-card">
+              <img
+                src="public/images/active-lifestyle.jpg"
+                alt="Group of smiling adults doing morning stretching and brisk walking in a green park"
+                class="comparison-photo"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="comparison-head">
+                <h3 data-i18n="phil_ex_heading">Importance of Regular Exercise</h3>
+                <span class="comparison-share tabular-nums">20%</span>
+              </div>
+              <p data-i18n="phil_ex_desc">
+                Consistent movement signals your body to build strength, maintain flexibility, and stay mentally refreshed.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span data-i18n="phil_ex_b1">Improves everyday stamina, posture, and flexibility</span>
+                </li>
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span data-i18n="phil_ex_b2">Supports lean muscle tone and bone strength</span>
+                </li>
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  <span data-i18n="phil_ex_b3">Lifts mood and encourages restful nightly sleep</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- 4 Daily Consistency Habits -->
+          <div class="reveal">
+            <h3 class="habits-heading" data-i18n="habits_heading">Daily Habits That Make Fitness Last</h3>
+            <div class="habits-grid">
+              <article class="habit-card">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                  </svg>
+                </div>
+                <h4 data-i18n="hab_1_title">Daily Hydration</h4>
+                <p data-i18n="hab_1_desc">Drink adequate water across the day to support digestion, energy, and skin clarity.</p>
+              </article>
+
+              <article class="habit-card">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <h4 data-i18n="hab_2_title">Mindful Meal Timing</h4>
+                <p data-i18n="hab_2_desc">Eat balanced meals at steady intervals to keep energy stable and avoid late-night overeating.</p>
+              </article>
+
+              <article class="habit-card">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                  </svg>
+                </div>
+                <h4 data-i18n="hab_3_title">Restorative Sleep</h4>
+                <p data-i18n="hab_3_desc">Prioritize 7 to 8 hours of quality rest each night for recovery and daily focus.</p>
+              </article>
+
+              <article class="habit-card">
+                <div class="icon-box icon-box--tint" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="17 1 21 5 17 9" />
+                    <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+                    <polyline points="7 23 3 19 7 15" />
+                    <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+                  </svg>
+                </div>
+                <h4 data-i18n="hab_4_title">Steady Consistency</h4>
+                <p data-i18n="hab_4_desc">Simple, repeatable habits practiced every day always outperform short-term extremes.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           F. HEALTH BENEFITS SECTION
+           ================================================================== -->
+      <section class="section section--light" id="benefits">
+        <div class="container">
+          <div class="benefits-intro-grid reveal">
+            <div>
+              <span class="eyebrow" data-i18n="benefits_eyebrow">Health Benefits</span>
+              <h2 class="section-title" data-i18n="benefits_heading">
+                Whole-Body Wellness for Every Stage of Life
+              </h2>
+              <p class="section-subtitle" data-i18n="benefits_subtext">
+                Discover how balanced nutrition and active daily routines support key areas of everyday well-being.
+              </p>
+            </div>
+
+            <div class="photo-frame benefits-photo">
+              <img
+                src="public/images/family-wellness.jpg"
+                alt="Happy multi-generational Indian family walking together in a sunlit green garden"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+
+          <div class="benefits-grid reveal">
+            <article class="benefit-card">
+              <div class="icon-box icon-box--tint" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="ben_1_title">Better Energy</h3>
+                <p data-i18n="ben_1_desc">
+                  Replace afternoon tiredness with sustained daily alertness through balanced breakfasts and steady hydration.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-card">
+              <div class="icon-box icon-box--tint" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="ben_2_title">Healthy Digestion</h3>
+                <p data-i18n="ben_2_desc">
+                  Support gut comfort and nutrient absorption with fiber-rich meals, adequate water, and mindful eating.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-card">
+              <div class="icon-box icon-box--tint" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="m5 9 7 2 7-2" />
+                  <path d="M12 11v6" />
+                  <path d="m9 21 3-4 3 4" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="ben_3_title">Strong Bones &amp; Joints</h3>
+                <p data-i18n="ben_3_desc">
+                  Care for posture and mobility with calcium- and protein-rich foods paired with regular gentle exercise.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-card">
+              <div class="icon-box icon-box--tint" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="ben_4_title">Healthy Skin</h3>
+                <p data-i18n="ben_4_desc">
+                  Nourish natural radiance and clarity from within using clean whole foods, vitamins, and hydration.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-card">
+              <div class="icon-box icon-box--tint" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="ben_5_title">Healthy Ageing</h3>
+                <p data-i18n="ben_5_desc">
+                  Maintain daily strength, mobility, and vitality across the years with age-appropriate nutrition and movement.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-card">
+              <div class="icon-box icon-box--tint" aria-hidden="true">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="ben_6_title">General Wellness</h3>
+                <p data-i18n="ben_6_desc">
+                  Build a balanced routine that supports weight management, immunity, restful sleep, and mental calm.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           G. WHY CHOOSE US + CALL-TO-ACTION BANNER
+           ================================================================== -->
+      <section class="section section--white" id="why-us">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow" data-i18n="why_eyebrow">Why Choose Us</span>
+            <h2 class="section-title" data-i18n="why_heading">Why Choose Mission Fit India?</h2>
+            <p class="section-subtitle" data-i18n="why_subtext">
+              Simple, people-first fitness and nutrition guidance designed around your everyday Indian lifestyle.
+            </p>
+          </div>
+
+          <div class="why-grid reveal">
+            <article class="why-card">
+              <div class="icon-box icon-box--primary" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <polyline points="16 11 18 13 22 9" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="why_1_title">Personalized Guidance</h3>
+                <p data-i18n="why_1_desc">Guidance tailored to your personal goals, everyday food habits, and daily schedule.</p>
+              </div>
+            </article>
+
+            <article class="why-card">
+              <div class="icon-box icon-box--primary" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="why_2_title">Nutrition-Focused Approach</h3>
+                <p data-i18n="why_2_desc">Built on our 80% Nutrition + 20% Exercise philosophy for practical, lasting progress.</p>
+              </div>
+            </article>
+
+            <article class="why-card">
+              <div class="icon-box icon-box--primary" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="why_3_title">Fitness Awareness</h3>
+                <p data-i18n="why_3_desc">Understand how daily food and movement choices work together so you stay confident long-term.</p>
+              </div>
+            </article>
+
+            <article class="why-card">
+              <div class="icon-box icon-box--primary" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="why_4_title">Healthy Lifestyle Guidance</h3>
+                <p data-i18n="why_4_desc">Develop sustainable sleep, hydration, meal timing, and active living routines that stick.</p>
+              </div>
+            </article>
+
+            <article class="why-card">
+              <div class="icon-box icon-box--primary" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="why_5_title">Support for All Age Groups</h3>
+                <p data-i18n="why_5_desc">Thoughtful wellness support for growing children, busy adults, and healthy ageing.</p>
+              </div>
+            </article>
+
+            <article class="why-card">
+              <div class="icon-box icon-box--primary" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="why_6_title">Online Consultation Available</h3>
+                <p data-i18n="why_6_desc">Connect conveniently via phone call or WhatsApp from wherever you are.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call To Action Banner -->
+      <section class="cta-banner">
+        <div class="container cta-banner-inner">
+          <h2 data-i18n="cta_heading">Your Health Is Your Greatest Investment.</h2>
+          <p data-i18n="cta_subtext">
+            Take the first step toward balanced nutrition, daily vitality, and a healthier routine with Mission Fit India &amp; Body Fuel Station.
+          </p>
+          <a href="#contact" class="btn btn--accent">
+            <span data-i18n="cta_button">Start Your Journey Today</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           H. CONTACT SECTION & WHATSAPP CONSULTATION FORM
+           ================================================================== -->
+      <section class="section section--light" id="contact">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <span class="eyebrow" data-i18n="contact_eyebrow">Contact &amp; Consultation</span>
+            <h2 class="section-title" data-i18n="contact_heading">
+              Let's Start Your Fitness Journey Together!
+            </h2>
+            <p class="section-subtitle" data-i18n="contact_subtext">
+              Call us directly, message on WhatsApp, or fill out the consultation form below to prepare your WhatsApp inquiry.
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <!-- Left: Direct Phone & WhatsApp Contact Cards -->
+            <div class="contact-panel">
+              <h3 data-i18n="contact_direct_title">Direct Contact Numbers</h3>
+
+              <div class="contact-list">
+                <!-- Dhiraj Neware -->
+                <div class="contact-item">
+                  <div>
+                    <p class="contact-person">Dhiraj Neware</p>
+                    <p class="contact-number tabular-nums">8805125515</p>
+                  </div>
+                  <div class="contact-item-actions">
+                    <a href="tel:+918805125515" class="btn btn--primary btn--sm" aria-label="Call Dhiraj Neware at 8805125515">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                      <span data-i18n="contact_call_now">Call Now</span>
+                    </a>
+                    <a
+                      href="https://wa.me/918805125515?text=Hello%20Mission%20Fit%20India%2C%20I%20would%20like%20to%20book%20a%20fitness%20and%20nutrition%20consultation."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn--whatsapp btn--sm"
+                      aria-label="WhatsApp Dhiraj Neware at 8805125515"
+                    >
+                      <span data-i18n="contact_whatsapp_us">WhatsApp Us</span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Himanshu Neware -->
+                <div class="contact-item">
+                  <div>
+                    <p class="contact-person">Himanshu Neware</p>
+                    <p class="contact-number tabular-nums">9325260063</p>
+                  </div>
+                  <div class="contact-item-actions">
+                    <a href="tel:+919325260063" class="btn btn--primary btn--sm" aria-label="Call Himanshu Neware at 9325260063">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                      <span data-i18n="contact_call_now">Call Now</span>
+                    </a>
+                    <a
+                      href="https://wa.me/919325260063?text=Hello%20Mission%20Fit%20India%2C%20I%20would%20like%20to%20book%20a%20fitness%20and%20nutrition%20consultation."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn--whatsapp btn--sm"
+                      aria-label="WhatsApp Himanshu Neware at 9325260063"
+                    >
+                      <span data-i18n="contact_whatsapp_us">WhatsApp Us</span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Additional Contact -->
+                <div class="contact-item">
+                  <div>
+                    <p class="contact-person" data-i18n="contact_additional">Additional Contact</p>
+                    <p class="contact-number tabular-nums">9421819606</p>
+                  </div>
+                  <div class="contact-item-actions">
+                    <a href="tel:+919421819606" class="btn btn--primary btn--sm" aria-label="Call additional contact 9421819606">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                      <span data-i18n="contact_call_now">Call Now</span>
+                    </a>
+                    <a
+                      href="https://wa.me/919421819606?text=Hello%20Mission%20Fit%20India%2C%20I%20would%20like%20to%20book%20a%20fitness%20and%20nutrition%20consultation."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn--whatsapp btn--sm"
+                      aria-label="WhatsApp additional contact 9421819606"
+                    >
+                      <span data-i18n="contact_whatsapp_us">WhatsApp Us</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <p class="contact-note" data-i18n="contact_note">
+                Online and phone consultations are available. Reach out at your convenience to discuss your nutrition and fitness goals.
+              </p>
+            </div>
+
+            <!-- Right: Validated Consultation Form (Opens WhatsApp with Prefilled Details) -->
+            <form class="consultation-form" id="consultation-form" novalidate>
+              <h3 data-i18n="contact_form_title">Request a Consultation via WhatsApp</h3>
+
+              <div class="whatsapp-notice">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span data-i18n="contact_whatsapp_notice">
+                  Note: Submitting this form prepares your details into a prefilled WhatsApp message so you can send it directly to Mission Fit India.
+                </span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-name" class="form-label" data-i18n="form_label_name">Full Name *</label>
+                  <input
+                    type="text"
+                    id="input-name"
+                    name="name"
+                    class="form-control"
+                    required
+                    autocomplete="name"
+                    data-i18n-placeholder="form_ph_name"
+                    placeholder="Enter your full name"
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="input-phone" class="form-label" data-i18n="form_label_phone">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="input-phone"
+                    name="phone"
+                    class="form-control"
+                    required
+                    inputmode="tel"
+                    autocomplete="tel"
+                    data-i18n-placeholder="form_ph_phone"
+                    placeholder="10-digit mobile number"
+                  />
+                  <span class="field-error" id="error-phone" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-email" class="form-label" data-i18n="form_label_email">Email Address (Optional)</label>
+                  <input
+                    type="email"
+                    id="input-email"
+                    name="email"
+                    class="form-control"
+                    inputmode="email"
+                    autocomplete="email"
+                    data-i18n-placeholder="form_ph_email"
+                    placeholder="yourname@example.com"
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="input-service" class="form-label" data-i18n="form_label_service">Service Interested In *</label>
+                  <select id="input-service" name="service" class="form-control" required>
+                    <!-- Options are filled automatically in the active language by script.js -->
+                  </select>
+                  <span class="field-error" id="error-service" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="input-message" class="form-label" data-i18n="form_label_message">Message</label>
+                <textarea
+                  id="input-message"
+                  name="message"
+                  class="form-control"
+                  data-i18n-placeholder="form_ph_message"
+                  placeholder="Share your health goals or preferred time for a call..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--accent">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+                <span data-i18n="form_submit_btn">Send via WhatsApp</span>
+              </button>
+
+              <!-- Ready-to-Send WhatsApp Confirmation Box -->
+              <div class="form-confirmation" id="form-confirmation" role="status" aria-live="polite">
+                <h4 data-i18n="confirm_title">Your WhatsApp consultation message is ready!</h4>
+                <p data-i18n="confirm_desc">
+                  Click the button below to open WhatsApp with your details prefilled and send your inquiry.
+                </p>
+                <div class="message-preview" id="message-preview"></div>
+                <div class="confirmation-actions">
+                  <a
+                    href="https://wa.me/918805125515"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary btn--sm"
+                    id="whatsapp-dhiraj-link"
+                    data-i18n="confirm_open_dhiraj"
+                  >
+                    Open WhatsApp (Dhiraj Neware)
+                  </a>
+                  <a
+                    href="https://wa.me/919325260063"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--outline btn--sm"
+                    id="whatsapp-himanshu-link"
+                    data-i18n="confirm_open_himanshu"
+                  >
+                    Send to Himanshu Neware
+                  </a>
+                  <button type="button" class="btn btn--sm btn--outline" id="reset-confirmation-btn" data-i18n="confirm_edit">
+                    Edit Details
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         I. FOOTER
+         ==================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand Info -->
+          <div class="footer-brand">
+            <div class="footer-brand-row">
+              <span class="footer-brand-mark" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </span>
+              <div>
+                <p class="footer-brand-name" data-i18n="brand_name">Mission Fit India</p>
+                <p class="footer-brand-assoc" data-i18n="brand_assoc">Body Fuel Station</p>
+              </div>
+            </div>
+            <p class="footer-desc" data-i18n="footer_intro">
+              Be Fit &amp; Help Others To Be Fit. Associated with Body Fuel Station — guiding individuals and families toward balanced nutrition and active daily living.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-col">
+            <h3 data-i18n="footer_quick_links">Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home" data-i18n="nav_home">Home</a></li>
+              <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+              <li><a href="#services" data-i18n="nav_services">Our Services</a></li>
+              <li><a href="#nutrition" data-i18n="nav_nutrition">Nutrition &amp; Fitness</a></li>
+              <li><a href="#benefits" data-i18n="nav_benefits">Health Benefits</a></li>
+              <li><a href="#contact" data-i18n="nav_contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Popular Services -->
+          <div class="footer-col">
+            <h3 data-i18n="footer_services">Our Services</h3>
+            <ul class="footer-links">
+              <li><a href="#services" data-i18n="srv_1_title">Weight Loss Guidance</a></li>
+              <li><a href="#services" data-i18n="srv_2_title">Weight Gain Guidance</a></li>
+              <li><a href="#services" data-i18n="srv_3_title">Muscle Gain Guidance</a></li>
+              <li><a href="#services" data-i18n="srv_4_title">Nutrition Guidance</a></li>
+              <li><a href="#services" data-i18n="srv_6_title">Child Growth &amp; Development</a></li>
+              <li><a href="#services" data-i18n="srv_12_title">General Wellness</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Details & Social Placeholders (No invented URLs) -->
+          <div class="footer-col">
+            <h3 data-i18n="footer_contact">Contact Details</h3>
+            <ul class="footer-contact-list">
+              <li>Dhiraj Neware: <a href="tel:+918805125515" class="tabular-nums">8805125515</a></li>
+              <li>Himanshu Neware: <a href="tel:+919325260063" class="tabular-nums">9325260063</a></li>
+              <li>
+                <span data-i18n="contact_additional">Additional Contact</span>:
+                <a href="tel:+919421819606" class="tabular-nums">9421819606</a>
+              </li>
+            </ul>
+
+            <div class="social-block">
+              <p class="social-title" data-i18n="footer_social_title">Social Channels</p>
+              <div class="social-placeholders" aria-label="Social media placeholders coming soon">
+                <span class="social-badge" title="Instagram (Coming Soon)" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </span>
+                <span class="social-badge" title="Facebook (Coming Soon)" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                  </svg>
+                </span>
+                <span class="social-badge" title="YouTube (Coming Soon)" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+                  </svg>
+                </span>
+              </div>
+              <p class="social-note" data-i18n="footer_social_note">Official social media pages coming soon.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Bar: Copyright & Footer Language Switcher -->
+        <div class="footer-bottom">
+          <p class="footer-copy" data-i18n="footer_copy">
+            © 2026 Mission Fit India &amp; Body Fuel Station. All rights reserved.
+          </p>
+          <div class="footer-lang" role="group" aria-label="Footer Language Switcher">
+            <button type="button" class="footer-lang-btn is-active" data-lang-btn="en">EN</button>
+            <span class="footer-lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="footer-lang-btn" data-lang-btn="hi">हिन्दी</button>
+            <span class="footer-lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="footer-lang-btn" data-lang-btn="mr">मराठी</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Load Translations First, Then Website Interactions -->
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
