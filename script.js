@@ -10,8 +10,8 @@
    ========================================================================== */
 
 const STORAGE_KEY = "mfi_selected_language";
-const PRIMARY_WHATSAPP_NUMBER = "918805125515";   // Dhiraj Neware
-const SECONDARY_WHATSAPP_NUMBER = "919325260063"; // Himanshu Neware
+const PRIMARY_WHATSAPP_NUMBER = "919325260063"; // Himanshu Neware
+const SECONDARY_WHATSAPP_NUMBER = "918805125515"; // Dhiraj Neware
 
 let currentLanguage = "en";
 
@@ -68,7 +68,7 @@ function buildWhatsAppMessage(values) {
     "I would like to request a fitness & nutrition consultation.",
     "",
     `Name: ${values.name.trim()}`,
-    `Phone: ${values.phone.trim()}`
+    `Phone: ${values.phone.trim()}`,
   ];
 
   if (values.email && values.email.trim()) {
@@ -112,7 +112,8 @@ function populateServiceDropdown(lang, keepSelectedKey) {
   if (!select) return;
 
   const dict = TRANSLATIONS[lang];
-  const previousValue = keepSelectedKey !== undefined ? keepSelectedKey : select.value;
+  const previousValue =
+    keepSelectedKey !== undefined ? keepSelectedKey : select.value;
 
   select.innerHTML = "";
 
@@ -228,7 +229,14 @@ function setupMobileNavigation() {
 
 function setupScrollEffects() {
   const header = document.getElementById("site-header");
-  const sectionIds = ["home", "about", "services", "nutrition", "benefits", "contact"];
+  const sectionIds = [
+    "home",
+    "about",
+    "services",
+    "nutrition",
+    "benefits",
+    "contact",
+  ];
   const sections = sectionIds
     .map((id) => document.getElementById(id))
     .filter(Boolean);
@@ -253,7 +261,9 @@ function setupScrollEffects() {
     });
   }
 
-  window.addEventListener("scroll", updateHeaderAndActiveNav, { passive: true });
+  window.addEventListener("scroll", updateHeaderAndActiveNav, {
+    passive: true,
+  });
   updateHeaderAndActiveNav();
 
   // Reveal sections & trigger 80/20 donut animation when scrolled into view
@@ -270,7 +280,7 @@ function setupScrollEffects() {
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.1 },
     );
 
     revealElements.forEach((element) => revealObserver.observe(element));
@@ -285,7 +295,7 @@ function setupScrollEffects() {
             }
           });
         },
-        { threshold: 0.25 }
+        { threshold: 0.25 },
       );
       donutObserver.observe(donutElement);
     }
@@ -403,9 +413,9 @@ function setupContactForm() {
         name: nameValue,
         phone: phoneValue,
         email: emailValue,
-        service: serviceKey
+        service: serviceKey,
       },
-      dict
+      dict,
     );
 
     // If any required field is invalid, show errors and focus the first invalid field
@@ -429,11 +439,17 @@ function setupContactForm() {
       phone: phoneValue,
       email: emailValue,
       service: selectedServiceLabel,
-      message: messageValue
+      message: messageValue,
     });
 
-    const dhirajUrl = buildWhatsAppUrl(PRIMARY_WHATSAPP_NUMBER, whatsappMessage);
-    const himanshuUrl = buildWhatsAppUrl(SECONDARY_WHATSAPP_NUMBER, whatsappMessage);
+    const dhirajUrl = buildWhatsAppUrl(
+      PRIMARY_WHATSAPP_NUMBER,
+      whatsappMessage,
+    );
+    const himanshuUrl = buildWhatsAppUrl(
+      SECONDARY_WHATSAPP_NUMBER,
+      whatsappMessage,
+    );
 
     if (messagePreview) {
       messagePreview.textContent = whatsappMessage;
@@ -478,6 +494,6 @@ if (typeof module !== "undefined" && module.exports) {
   module.exports = {
     validateContactForm,
     buildWhatsAppMessage,
-    buildWhatsAppUrl
+    buildWhatsAppUrl,
   };
 }
